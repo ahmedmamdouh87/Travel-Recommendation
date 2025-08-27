@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Travel Recommendation</title>
+  <link rel="stylesheet" href="./travel_recommendation.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">
+      <img src="./logo.png" alt="Logo">
+      <h1>Travel Recommendation</h1>
+    </div>
+    <ul class="nav-links">
+      <li><a href="./travel_recommendation.html">Home</a></li>
+      <li><a href="./travel_about.html">About Us</a></li>
+      <li><a href="./travel_contact.html">Contact Us</a></li>
+    </ul>
+    <div class="search-bar">
+      <input type="text" id="destinationInput" placeholder="Enter a destination or keyword">
+      <button id="btnSearch">Search</button>
+      <button id="btnReset">Clear</button>
+    </div>
+  </nav>
+
+  <!-- Homepage Section -->
+  <section class="home">
+    <div class="intro">
+      <h1>Welcome to Travel Recommendation</h1>
+      <p>
+        Discover your next adventure with personalized travel recommendations.  
+        Whether you're looking for a relaxing getaway, cultural exploration, or thrilling experiences,  
+        we’ve got the perfect destination for you.
+      </p>
+    </div>
+  </section>
+
+  <!-- Search Results Section -->
+<section id="results" class="results">
+  <h2>Recommended Destinations</h2>
+  <div id="results-container"></div>
+</section>
+
+<script src="./travel_recommendation.js"></script>
+
+
+  <!-- Social Media Icons -->
+  <!-- Social Media Icons -->
+<!-- Social Media Icons -->
+<div class="social-icons">
+  <a href="https://facebook.com" target="_blank">
+    <img src="icons/facebook.png" alt="Facebook">
+  </a>
+  <a href="https://twitter.com" target="_blank">
+    <img src="icons/twitter.jpg" alt="Twitter">
+  </a>
+  <a href="https://instagram.com" target="_blank">
+    <img src="icons/instagram.jpg" alt="Instagram">
+  </a>
+</div>
+
+  <script src="./travel_recommendation_api.js"></script>
+</body>
+</html>
